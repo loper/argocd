@@ -3,7 +3,7 @@
 namespace: alle-mail
 
 image:
-  tag: "b7c8de3b" # updated by deploy_prod.sh
+  tag: "fe7b78e3" # updated by deploy_prod.sh
 
 nodes:
   tracker: "baldur"
